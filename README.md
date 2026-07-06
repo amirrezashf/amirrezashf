@@ -22,3 +22,5 @@ I enjoy designing systems that are not only functional, but scalable, maintainab
 Email: amirreza.sr@gmail.com
 
 Thanks for visiting my profile :D
+
+<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg"  />
