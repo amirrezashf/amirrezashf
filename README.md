@@ -13,7 +13,6 @@ I enjoy designing systems that are not only functional, but scalable, maintainab
 - ⚙️ Passionate about automation, performance optimization, and scalable infrastructure
 - 📈 Experienced in SEO, digital growth strategies, and data-driven decision making
 - 🤖 Exploring AI-powered solutions for business operations and customer experiences
-- 🚗 Active in digital transformation projects within the automotive industry
 
 ---
 
