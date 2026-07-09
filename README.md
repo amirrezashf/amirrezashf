@@ -20,6 +20,11 @@ I enjoy designing systems that are not only functional, but scalable, maintainab
 
 Email: amirreza.sr@gmail.com
 
-Thanks for visiting my profile :D
+# 📊 My GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=amirrezashf&theme=blue-green&hide_border=true&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=amirrezashf&theme=blue-green&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=amirrezashf&theme=blue-green&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 <img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg"  />
+
+Thanks for visiting my profile :D
