@@ -1,30 +1,60 @@
-# Hi there, I'm Amirreza Shayesteh Far 👋
+# Hi, I'm Amirreza Shayesteh Far 👋
 
-Software Architect, Web Developer, and Digital Product Builder.
-
-I enjoy designing systems that are not only functional, but scalable, maintainable, and capable of solving real business problems. My work spans software architecture, web development, infrastructure optimization, SEO, automation, and digital transformation projects.
+I design and build software that solves real-world problems.
+My primary focus is creating scalable architectures, business platforms, automation systems, and AI-powered applications with an emphasis on clean code, maintainability, security, and performance.
 
 ---
 
 ## 🚀 About Me
 
-- 💻 Software Architect & Full-Stack Web Developer
-- 🌐 Specialized in WordPress, WooCommerce, and custom business platforms
-- ⚙️ Passionate about automation, performance optimization, and scalable infrastructure
-- 📈 Experienced in SEO, digital growth strategies, and data-driven decision making
-- 🤖 Exploring AI-powered solutions for business operations and customer experiences
+- 🏗 Software Architecture & System Design
+- 💻 Full-Stack Web Development
+- ⚡ Laravel, PHP, JavaScript & Modern Web Technologies
+- 🛒 WordPress & WooCommerce Development
+- 🤖 AI Integrations, LLM Applications & Automation
+- 🔍 Performance Optimization & SEO
+- 🔐 Secure Business Platforms & Internal Tools
+- 📈 Product Strategy & Digital Transformation
 
 ---
 
-## 📫 Connect With Me
+## 🛠 Tech Stack
 
-Email: amirreza.sr@gmail.com
+### Backend
 
-# 📊 My GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=amirrezashf&theme=blue-green&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=amirrezashf&theme=blue-green&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=amirrezashf&theme=blue-green&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+- PHP
+- Laravel
+- WordPress
+- WooCommerce
+- MySQL
+- PostgreSQL
 
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg"  />
+### Frontend
+
+- HTML
+- CSS
+- JavaScript
+- Tailwind CSS
+- Alpine.js
+
+---
+
+## 📫 Contact
+
+- Email: **amirreza.sr@gmail.com**
+
+---
+
+# 📊 GitHub Statistics
+
+![](https://github-readme-stats.shion.dev/api?username=amirrezashf&theme=blue-green&hide_border=true&include_all_commits=true&count_private=true)
+
+![](https://streak-stats.demolab.com/?user=amirrezashf&theme=blue-green&hide_border=true)
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=amirrezashf&theme=blue-green&hide_border=true&layout=compact)
+
+---
+
+<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg" />
 
 Thanks for visiting my profile :D
