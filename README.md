@@ -1,7 +1,7 @@
 # Hi, I'm Amirreza Shayesteh Far 👋
 
-I design and build software that solves real-world problems.
-My primary focus is creating scalable architectures, business platforms, automation systems, and AI-powered applications with an emphasis on clean code, maintainability, security, and performance.
+Software Architect, Full-Stack Web Developer & Digital Product Builder.
+I design and build scalable, secure, and maintainable software with a focus on solving real-world business problems.
 
 ---
 
@@ -9,43 +9,32 @@ My primary focus is creating scalable architectures, business platforms, automat
 
 - 🏗 Software Architecture & System Design
 - 💻 Full-Stack Web Development
-- ⚡ Laravel, PHP, JavaScript & Modern Web Technologies
-- 🛒 WordPress & WooCommerce Development
 - 🤖 AI Integrations, LLM Applications & Automation
-- 🔍 Performance Optimization & SEO
-- 🔐 Secure Business Platforms & Internal Tools
+- ⚙️ Infrastructure & Performance Optimization
+- 🔍 SEO & Digital Growth
 - 📈 Product Strategy & Digital Transformation
 
 ---
 
 ## 🛠 Tech Stack
 
-### Backend
+**Languages & Frameworks:** PHP, Laravel, JavaScript, HTML, CSS, Tailwind CSS, Alpine.js
 
-- PHP
-- Laravel
-- WordPress
-- WooCommerce
-- MySQL
-- PostgreSQL
+**Platforms:** WordPress, WooCommerce
 
-### Frontend
+**Databases:** PostgreSQL, MySQL, Redis
 
-- HTML
-- CSS
-- JavaScript
-- Tailwind CSS
-- Alpine.js
+**Development & Infrastructure:** Git, GitHub, Docker, Linux, Nginx
 
 ---
 
 ## 📫 Contact
 
-- Email: **amirreza.sr@gmail.com**
+Email: **amirreza.sr@gmail.com**
 
 ---
 
-# 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 ![](https://github-readme-stats.shion.dev/api?username=amirrezashf&theme=blue-green&hide_border=true&include_all_commits=true&count_private=true)
 
